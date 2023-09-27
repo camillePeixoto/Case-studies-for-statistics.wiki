@@ -55,14 +55,14 @@ Below are the case studies, which were carried out over a period of 4 months, an
 
 ***
 
-*Case 6:
+* Case 6:
 
 [Statement of case 6](https://github.com/camillePeixoto/Case-studies-for-statistics/files/12740116/ESTUDO.DE.CASO.6.pdf)
 
 [Report of case 6](https://github.com/camillePeixoto/Case-studies-for-statistics/files/12740117/Camille_Peixoto_Almeida_12702259_case6.pdf)
 
 ***
-*Case 7:
+* Case 7:
 
 [Statement of case 7](https://github.com/camillePeixoto/Case-studies-for-statistics/files/12740121/ESTUDO.DE.CASO.7.pdf)
 
@@ -78,7 +78,7 @@ Below are the case studies, which were carried out over a period of 4 months, an
 
 ***
 
-*Case 9:
+* Case 9:
 
 [Statement of case 9](https://github.com/camillePeixoto/Case-studies-for-statistics/files/12740135/ESTUDO.DE.CASO.9.pdf)
 
